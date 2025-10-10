@@ -1,0 +1,404 @@
+[
+  {
+    "id": "VEH_001",
+    "vin": "1HGBH41JXMN109186",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2022,
+    "customerId": "CUST_001",
+    "telematics": {
+      "mileage": 24500,
+      "engineHours": 612.5,
+      "fuelEfficiency": 28.4,
+      "drivingBehavior": {
+        "averageSpeed": 34.2,
+        "hardBraking": 2.1,
+        "rapidAcceleration": 1.8,
+        "idleTime": 15.3,
+        "nightDriving": 8.7,
+        "cityDriving": 65.2,
+        "highwayDriving": 34.8
+      },
+      "lastUpdate": "2024-10-10T08:30:00Z",
+      "diagnosticTroubleCodes": []
+    },
+    "maintenanceHistory": [
+      {
+        "id": "MAINT_001",
+        "vehicleId": "VEH_001",
+        "serviceDate": "2024-09-15T00:00:00Z",
+        "serviceType": "routine",
+        "componentsServiced": ["oil", "filter", "tires"],
+        "cost": 125.50,
+        "serviceCenter": "SC_001",
+        "technician": "John Smith",
+        "notes": "Routine maintenance completed",
+        "followUpRequired": false,
+        "customerSatisfaction": 4.8
+      }
+    ],
+    "sensorData": {
+      "engineTemperature": 198,
+      "batteryVoltage": 12.6,
+      "oilPressure": 35,
+      "tirePressure": {
+        "frontLeft": 34,
+        "frontRight": 35,
+        "rearLeft": 33,
+        "rearRight": 34
+      },
+      "brakeWear": {
+        "frontLeft": 75,
+        "frontRight": 72,
+        "rearLeft": 80,
+        "rearRight": 78
+      },
+      "transmissionFluid": 185,
+      "coolantLevel": 85,
+      "timestamp": "2024-10-10T08:30:00Z",
+      "abnormalReadings": []
+    },
+    "healthScore": 92,
+    "nextServiceDue": "2025-01-15T00:00:00Z",
+    "currentLocation": {
+      "latitude": 40.7128,
+      "longitude": -74.0060,
+      "address": "123 Main St, New York, NY 10001"
+    }
+  },
+  {
+    "id": "VEH_002",
+    "vin": "JHMCM56557C404453",
+    "make": "Honda",
+    "model": "Civic",
+    "year": 2021,
+    "customerId": "CUST_002",
+    "telematics": {
+      "mileage": 38750,
+      "engineHours": 968.8,
+      "fuelEfficiency": 31.2,
+      "drivingBehavior": {
+        "averageSpeed": 28.9,
+        "hardBraking": 3.4,
+        "rapidAcceleration": 2.7,
+        "idleTime": 22.1,
+        "nightDriving": 12.3,
+        "cityDriving": 78.5,
+        "highwayDriving": 21.5
+      },
+      "lastUpdate": "2024-10-10T09:15:00Z",
+      "diagnosticTroubleCodes": ["P0171"]
+    },
+    "maintenanceHistory": [
+      {
+        "id": "MAINT_002",
+        "vehicleId": "VEH_002",
+        "serviceDate": "2024-08-22T00:00:00Z",
+        "serviceType": "repair",
+        "componentsServiced": ["air_filter", "mass_airflow_sensor"],
+        "cost": 285.75,
+        "serviceCenter": "SC_002",
+        "technician": "Sarah Johnson",
+        "notes": "Lean condition resolved",
+        "followUpRequired": true,
+        "customerSatisfaction": 4.5
+      }
+    ],
+    "sensorData": {
+      "engineTemperature": 205,
+      "batteryVoltage": 12.3,
+      "oilPressure": 28,
+      "tirePressure": {
+        "frontLeft": 31,
+        "frontRight": 32,
+        "rearLeft": 30,
+        "rearRight": 31
+      },
+      "brakeWear": {
+        "frontLeft": 45,
+        "frontRight": 42,
+        "rearLeft": 60,
+        "rearRight": 58
+      },
+      "transmissionFluid": 192,
+      "coolantLevel": 75,
+      "timestamp": "2024-10-10T09:15:00Z",
+      "abnormalReadings": ["low_tire_pressure", "brake_wear_warning"]
+    },
+    "healthScore": 78,
+    "nextServiceDue": "2024-11-20T00:00:00Z",
+    "currentLocation": {
+      "latitude": 34.0522,
+      "longitude": -118.2437,
+      "address": "456 Oak Ave, Los Angeles, CA 90210"
+    }
+  },
+  {
+    "id": "VEH_003",
+    "vin": "1FTFW1ET5DFC12345",
+    "make": "Ford",
+    "model": "F-150",
+    "year": 2020,
+    "customerId": "CUST_003",
+    "telematics": {
+      "mileage": 52300,
+      "engineHours": 1307.5,
+      "fuelEfficiency": 22.8,
+      "drivingBehavior": {
+        "averageSpeed": 42.7,
+        "hardBraking": 4.2,
+        "rapidAcceleration": 3.9,
+        "idleTime": 28.4,
+        "nightDriving": 15.6,
+        "cityDriving": 45.2,
+        "highwayDriving": 54.8
+      },
+      "lastUpdate": "2024-10-10T07:45:00Z",
+      "diagnosticTroubleCodes": ["P0300", "C0035"]
+    },
+    "maintenanceHistory": [
+      {
+        "id": "MAINT_003",
+        "vehicleId": "VEH_003",
+        "serviceDate": "2024-09-05T00:00:00Z",
+        "serviceType": "repair",
+        "componentsServiced": ["spark_plugs", "ignition_coils"],
+        "cost": 485.25,
+        "serviceCenter": "SC_003",
+        "technician": "Mike Davis",
+        "notes": "Engine misfire resolved",
+        "followUpRequired": true,
+        "customerSatisfaction": 4.2
+      }
+    ],
+    "sensorData": {
+      "engineTemperature": 210,
+      "batteryVoltage": 12.1,
+      "oilPressure": 22,
+      "tirePressure": {
+        "frontLeft": 36,
+        "frontRight": 35,
+        "rearLeft": 34,
+        "rearRight": 36
+      },
+      "brakeWear": {
+        "frontLeft": 25,
+        "frontRight": 28,
+        "rearLeft": 35,
+        "rearRight": 32
+      },
+      "transmissionFluid": 205,
+      "coolantLevel": 65,
+      "timestamp": "2024-10-10T07:45:00Z",
+      "abnormalReadings": ["low_battery_voltage", "brake_wear_critical", "engine_temp_high"]
+    },
+    "healthScore": 65,
+    "nextServiceDue": "2024-10-25T00:00:00Z",
+    "currentLocation": {
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "address": "789 Elm St, Chicago, IL 60601"
+    }
+  },
+  {
+    "id": "VEH_004",
+    "vin": "1G1BC5SM8H7123456",
+    "make": "Chevrolet",
+    "model": "Malibu",
+    "year": 2019,
+    "customerId": "CUST_004",
+    "telematics": {
+      "mileage": 67850,
+      "engineHours": 1696.3,
+      "fuelEfficiency": 26.9,
+      "drivingBehavior": {
+        "averageSpeed": 31.5,
+        "hardBraking": 2.8,
+        "rapidAcceleration": 2.3,
+        "idleTime": 18.7,
+        "nightDriving": 9.2,
+        "cityDriving": 68.3,
+        "highwayDriving": 31.7
+      },
+      "lastUpdate": "2024-10-10T10:20:00Z",
+      "diagnosticTroubleCodes": ["P0420"]
+    },
+    "maintenanceHistory": [
+      {
+        "id": "MAINT_004",
+        "vehicleId": "VEH_004",
+        "serviceDate": "2024-07-18T00:00:00Z",
+        "serviceType": "routine",
+        "componentsServiced": ["oil", "transmission_fluid", "cabin_filter"],
+        "cost": 195.80,
+        "serviceCenter": "SC_001",
+        "technician": "Lisa Brown",
+        "notes": "Regular service completed",
+        "followUpRequired": false,
+        "customerSatisfaction": 4.6
+      }
+    ],
+    "sensorData": {
+      "engineTemperature": 202,
+      "batteryVoltage": 12.4,
+      "oilPressure": 30,
+      "tirePressure": {
+        "frontLeft": 33,
+        "frontRight": 34,
+        "rearLeft": 32,
+        "rearRight": 33
+      },
+      "brakeWear": {
+        "frontLeft": 55,
+        "frontRight": 52,
+        "rearLeft": 68,
+        "rearRight": 65
+      },
+      "transmissionFluid": 188,
+      "coolantLevel": 78,
+      "timestamp": "2024-10-10T10:20:00Z",
+      "abnormalReadings": ["catalytic_converter_efficiency"]
+    },
+    "healthScore": 81,
+    "nextServiceDue": "2024-12-18T00:00:00Z",
+    "currentLocation": {
+      "latitude": 29.7604,
+      "longitude": -95.3698,
+      "address": "321 Pine St, Houston, TX 77001"
+    }
+  },
+  {
+    "id": "VEH_005",
+    "vin": "WBAJA5C50KB123456",
+    "make": "BMW",
+    "model": "3 Series",
+    "year": 2023,
+    "customerId": "CUST_005",
+    "telematics": {
+      "mileage": 15680,
+      "engineHours": 392.0,
+      "fuelEfficiency": 29.1,
+      "drivingBehavior": {
+        "averageSpeed": 38.6,
+        "hardBraking": 1.5,
+        "rapidAcceleration": 2.8,
+        "idleTime": 12.4,
+        "nightDriving": 6.8,
+        "cityDriving": 52.7,
+        "highwayDriving": 47.3
+      },
+      "lastUpdate": "2024-10-10T11:00:00Z",
+      "diagnosticTroubleCodes": []
+    },
+    "maintenanceHistory": [
+      {
+        "id": "MAINT_005",
+        "vehicleId": "VEH_005",
+        "serviceDate": "2024-06-10T00:00:00Z",
+        "serviceType": "routine",
+        "componentsServiced": ["oil", "brake_fluid", "inspection"],
+        "cost": 325.00,
+        "serviceCenter": "SC_004",
+        "technician": "James Wilson",
+        "notes": "First service completed",
+        "followUpRequired": false,
+        "customerSatisfaction": 4.9
+      }
+    ],
+    "sensorData": {
+      "engineTemperature": 195,
+      "batteryVoltage": 12.8,
+      "oilPressure": 40,
+      "tirePressure": {
+        "frontLeft": 35,
+        "frontRight": 35,
+        "rearLeft": 33,
+        "rearRight": 33
+      },
+      "brakeWear": {
+        "frontLeft": 92,
+        "frontRight": 90,
+        "rearLeft": 95,
+        "rearRight": 93
+      },
+      "transmissionFluid": 175,
+      "coolantLevel": 92,
+      "timestamp": "2024-10-10T11:00:00Z",
+      "abnormalReadings": []
+    },
+    "healthScore": 96,
+    "nextServiceDue": "2025-03-10T00:00:00Z",
+    "currentLocation": {
+      "latitude": 33.4484,
+      "longitude": -112.0740,
+      "address": "654 Cedar Ln, Phoenix, AZ 85001"
+    }
+  },
+  {
+    "id": "VEH_006",
+    "vin": "5NPE34AF6JH123456",
+    "make": "Hyundai",
+    "model": "Sonata",
+    "year": 2018,
+    "customerId": "CUST_006",
+    "telematics": {
+      "mileage": 85230,
+      "engineHours": 2130.8,
+      "fuelEfficiency": 25.3,
+      "drivingBehavior": {
+        "averageSpeed": 29.4,
+        "hardBraking": 5.6,
+        "rapidAcceleration": 4.2,
+        "idleTime": 32.1,
+        "nightDriving": 18.9,
+        "cityDriving": 82.4,
+        "highwayDriving": 17.6
+      },
+      "lastUpdate": "2024-10-10T06:30:00Z",
+      "diagnosticTroubleCodes": ["P0750", "B0001"]
+    },
+    "maintenanceHistory": [
+      {
+        "id": "MAINT_006",
+        "vehicleId": "VEH_006",
+        "serviceDate": "2024-08-05T00:00:00Z",
+        "serviceType": "repair",
+        "componentsServiced": ["transmission_solenoid", "brake_pads"],
+        "cost": 825.40,
+        "serviceCenter": "SC_002",
+        "technician": "Robert Lee",
+        "notes": "Transmission and brake issues addressed",
+        "followUpRequired": true,
+        "customerSatisfaction": 3.8
+      }
+    ],
+    "sensorData": {
+      "engineTemperature": 215,
+      "batteryVoltage": 11.9,
+      "oilPressure": 18,
+      "tirePressure": {
+        "frontLeft": 28,
+        "frontRight": 29,
+        "rearLeft": 27,
+        "rearRight": 28
+      },
+      "brakeWear": {
+        "frontLeft": 15,
+        "frontRight": 12,
+        "rearLeft": 25,
+        "rearRight": 22
+      },
+      "transmissionFluid": 218,
+      "coolantLevel": 58,
+      "timestamp": "2024-10-10T06:30:00Z",
+      "abnormalReadings": ["critical_battery_voltage", "brake_wear_critical", "transmission_overheat", "tire_pressure_low"]
+    },
+    "healthScore": 42,
+    "nextServiceDue": "2024-10-15T00:00:00Z",
+    "currentLocation": {
+      "latitude": 39.7392,
+      "longitude": -104.9903,
+      "address": "987 Birch Rd, Denver, CO 80202"
+    }
+  }
+]

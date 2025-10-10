@@ -1,0 +1,238 @@
+[
+  {
+    "id": "CUST_001",
+    "name": "John Anderson",
+    "email": "john.anderson@email.com",
+    "phone": "+1-555-0101",
+    "preferences": {
+      "preferredChannel": "email",
+      "reminderFrequency": 2,
+      "communicationTime": "morning",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": false
+    },
+    "communicationHistory": [
+      {
+        "id": "COMM_001",
+        "customerId": "CUST_001",
+        "vehicleId": "VEH_001",
+        "messageType": "maintenance_reminder",
+        "content": "Your Toyota Camry is due for routine maintenance in 30 days.",
+        "channel": "email",
+        "status": "delivered",
+        "timestamp": "2024-09-15T09:00:00Z",
+        "priority": 3,
+        "responseRequired": false,
+        "automatedResponse": true
+      }
+    ],
+    "vehicles": ["VEH_001"],
+    "loyaltyLevel": "gold",
+    "totalSpent": 2450.75,
+    "satisfactionScore": 4.8
+  },
+  {
+    "id": "CUST_002",
+    "name": "Sarah Martinez",
+    "email": "sarah.martinez@email.com",
+    "phone": "+1-555-0202",
+    "preferences": {
+      "preferredChannel": "sms",
+      "reminderFrequency": 1,
+      "communicationTime": "afternoon",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": true
+    },
+    "communicationHistory": [
+      {
+        "id": "COMM_002",
+        "customerId": "CUST_002",
+        "vehicleId": "VEH_002",
+        "messageType": "urgent_alert",
+        "content": "Your Honda Civic requires immediate attention. Engine diagnostic code detected.",
+        "channel": "sms",
+        "status": "read",
+        "timestamp": "2024-08-20T14:30:00Z",
+        "priority": 8,
+        "responseRequired": true,
+        "automatedResponse": true
+      }
+    ],
+    "vehicles": ["VEH_002"],
+    "loyaltyLevel": "silver",
+    "totalSpent": 1875.50,
+    "satisfactionScore": 4.5
+  },
+  {
+    "id": "CUST_003",
+    "name": "Michael Thompson",
+    "email": "mike.thompson@email.com",
+    "phone": "+1-555-0303",
+    "preferences": {
+      "preferredChannel": "voice",
+      "reminderFrequency": 3,
+      "communicationTime": "evening",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": false
+    },
+    "communicationHistory": [
+      {
+        "id": "COMM_003",
+        "customerId": "CUST_003",
+        "vehicleId": "VEH_003",
+        "messageType": "appointment_confirmation",
+        "content": "Your Ford F-150 service appointment is confirmed for October 25th at 9:00 AM.",
+        "channel": "voice",
+        "status": "delivered",
+        "timestamp": "2024-10-08T18:00:00Z",
+        "priority": 5,
+        "responseRequired": false,
+        "automatedResponse": false
+      }
+    ],
+    "vehicles": ["VEH_003"],
+    "loyaltyLevel": "bronze",
+    "totalSpent": 3250.25,
+    "satisfactionScore": 4.2
+  },
+  {
+    "id": "CUST_004",
+    "name": "Jennifer Wilson",
+    "email": "jennifer.wilson@email.com",
+    "phone": "+1-555-0404",
+    "preferences": {
+      "preferredChannel": "email",
+      "reminderFrequency": 2,
+      "communicationTime": "morning",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": true
+    },
+    "communicationHistory": [
+      {
+        "id": "COMM_004",
+        "customerId": "CUST_004",
+        "vehicleId": "VEH_004",
+        "messageType": "service_complete",
+        "content": "Your Chevrolet Malibu service has been completed. Total cost: $195.80",
+        "channel": "email",
+        "status": "read",
+        "timestamp": "2024-07-18T16:30:00Z",
+        "priority": 3,
+        "responseRequired": false,
+        "automatedResponse": true
+      }
+    ],
+    "vehicles": ["VEH_004"],
+    "loyaltyLevel": "gold",
+    "totalSpent": 4125.80,
+    "satisfactionScore": 4.6
+  },
+  {
+    "id": "CUST_005",
+    "name": "David Chang",
+    "email": "david.chang@email.com",
+    "phone": "+1-555-0505",
+    "preferences": {
+      "preferredChannel": "in_app",
+      "reminderFrequency": 1,
+      "communicationTime": "anytime",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": false
+    },
+    "communicationHistory": [
+      {
+        "id": "COMM_005",
+        "customerId": "CUST_005",
+        "vehicleId": "VEH_005",
+        "messageType": "follow_up",
+        "content": "How was your recent BMW 3 Series service experience?",
+        "channel": "in_app",
+        "status": "responded",
+        "timestamp": "2024-06-12T12:00:00Z",
+        "priority": 2,
+        "responseRequired": true,
+        "automatedResponse": true
+      }
+    ],
+    "vehicles": ["VEH_005"],
+    "loyaltyLevel": "platinum",
+    "totalSpent": 5675.00,
+    "satisfactionScore": 4.9
+  },
+  {
+    "id": "CUST_006",
+    "name": "Lisa Rodriguez",
+    "email": "lisa.rodriguez@email.com",
+    "phone": "+1-555-0606",
+    "preferences": {
+      "preferredChannel": "sms",
+      "reminderFrequency": 3,
+      "communicationTime": "afternoon",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": false
+    },
+    "communicationHistory": [
+      {
+        "id": "COMM_006",
+        "customerId": "CUST_006",
+        "vehicleId": "VEH_006",
+        "messageType": "urgent_alert",
+        "content": "Critical: Your Hyundai Sonata requires immediate service. Multiple systems affected.",
+        "channel": "sms",
+        "status": "delivered",
+        "timestamp": "2024-10-09T08:45:00Z",
+        "priority": 10,
+        "responseRequired": true,
+        "automatedResponse": true
+      }
+    ],
+    "vehicles": ["VEH_006"],
+    "loyaltyLevel": "silver",
+    "totalSpent": 2890.40,
+    "satisfactionScore": 3.8
+  },
+  {
+    "id": "CUST_007",
+    "name": "Robert Kim",
+    "email": "robert.kim@email.com",
+    "phone": "+1-555-0707",
+    "preferences": {
+      "preferredChannel": "email",
+      "reminderFrequency": 2,
+      "communicationTime": "morning",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": true
+    },
+    "communicationHistory": [],
+    "vehicles": ["VEH_007"],
+    "loyaltyLevel": "bronze",
+    "totalSpent": 850.25,
+    "satisfactionScore": 4.4
+  },
+  {
+    "id": "CUST_008",
+    "name": "Amanda Foster",
+    "email": "amanda.foster@email.com",
+    "phone": "+1-555-0808",
+    "preferences": {
+      "preferredChannel": "push_notification",
+      "reminderFrequency": 1,
+      "communicationTime": "evening",
+      "language": "en",
+      "serviceNotifications": true,
+      "marketingOptIn": false
+    },
+    "communicationHistory": [],
+    "vehicles": ["VEH_008"],
+    "loyaltyLevel": "gold",
+    "totalSpent": 3750.90,
+    "satisfactionScore": 4.7
+  }
+]
