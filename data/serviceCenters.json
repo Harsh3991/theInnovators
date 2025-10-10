@@ -1,0 +1,212 @@
+[
+  {
+    "id": "SC_001",
+    "name": "Downtown Auto Service Center",
+    "location": {
+      "latitude": 40.7589,
+      "longitude": -73.9851,
+      "address": "150 Broadway, New York, NY 10038"
+    },
+    "capacity": {
+      "totalBays": 12,
+      "availableBays": 8,
+      "specializedBays": {
+        "diagnostic": 3,
+        "quick_service": 4,
+        "heavy_repair": 2,
+        "specialty": 1
+      },
+      "maxDailyAppointments": 48,
+      "currentBookings": 32
+    },
+    "operatingHours": {
+      "monday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "tuesday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "wednesday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "thursday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "friday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "saturday": { "open": "08:00", "close": "16:00", "isOpen": true },
+      "sunday": { "open": "00:00", "close": "00:00", "isOpen": false }
+    },
+    "services": ["routine", "repair", "inspection", "emergency"],
+    "expertise": ["all_makes", "diagnostics", "electrical", "transmission"],
+    "currentLoad": 0.67,
+    "rating": 4.6,
+    "certifications": ["ASE_certified", "manufacturer_authorized", "state_licensed"]
+  },
+  {
+    "id": "SC_002",
+    "name": "West Coast Motors",
+    "location": {
+      "latitude": 34.0522,
+      "longitude": -118.2437,
+      "address": "2500 Wilshire Blvd, Los Angeles, CA 90057"
+    },
+    "capacity": {
+      "totalBays": 16,
+      "availableBays": 11,
+      "specializedBays": {
+        "diagnostic": 4,
+        "quick_service": 6,
+        "heavy_repair": 3,
+        "specialty": 2
+      },
+      "maxDailyAppointments": 64,
+      "currentBookings": 45
+    },
+    "operatingHours": {
+      "monday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "tuesday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "wednesday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "thursday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "friday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "saturday": { "open": "07:00", "close": "17:00", "isOpen": true },
+      "sunday": { "open": "09:00", "close": "15:00", "isOpen": true }
+    },
+    "services": ["routine", "repair", "inspection", "emergency", "recall"],
+    "expertise": ["toyota", "honda", "nissan", "hybrid_electric", "diagnostics"],
+    "currentLoad": 0.70,
+    "rating": 4.4,
+    "certifications": ["ASE_certified", "hybrid_specialist", "state_licensed"]
+  },
+  {
+    "id": "SC_003",
+    "name": "Midwest Auto Repair",
+    "location": {
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "address": "1234 Michigan Ave, Chicago, IL 60605"
+    },
+    "capacity": {
+      "totalBays": 10,
+      "availableBays": 6,
+      "specializedBays": {
+        "diagnostic": 2,
+        "quick_service": 4,
+        "heavy_repair": 2,
+        "specialty": 1
+      },
+      "maxDailyAppointments": 40,
+      "currentBookings": 28
+    },
+    "operatingHours": {
+      "monday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "tuesday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "wednesday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "thursday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "friday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "saturday": { "open": "08:00", "close": "16:00", "isOpen": true },
+      "sunday": { "open": "00:00", "close": "00:00", "isOpen": false }
+    },
+    "services": ["routine", "repair", "inspection"],
+    "expertise": ["ford", "chevrolet", "gmc", "diesel", "fleet_service"],
+    "currentLoad": 0.70,
+    "rating": 4.3,
+    "certifications": ["ASE_certified", "diesel_specialist", "state_licensed"]
+  },
+  {
+    "id": "SC_004",
+    "name": "Luxury Auto Specialists",
+    "location": {
+      "latitude": 33.4484,
+      "longitude": -112.0740,
+      "address": "5678 Scottsdale Rd, Phoenix, AZ 85251"
+    },
+    "capacity": {
+      "totalBays": 8,
+      "availableBays": 5,
+      "specializedBays": {
+        "diagnostic": 2,
+        "quick_service": 2,
+        "heavy_repair": 1,
+        "specialty": 3
+      },
+      "maxDailyAppointments": 24,
+      "currentBookings": 18
+    },
+    "operatingHours": {
+      "monday": { "open": "07:30", "close": "18:30", "isOpen": true },
+      "tuesday": { "open": "07:30", "close": "18:30", "isOpen": true },
+      "wednesday": { "open": "07:30", "close": "18:30", "isOpen": true },
+      "thursday": { "open": "07:30", "close": "18:30", "isOpen": true },
+      "friday": { "open": "07:30", "close": "18:30", "isOpen": true },
+      "saturday": { "open": "08:00", "close": "17:00", "isOpen": true },
+      "sunday": { "open": "00:00", "close": "00:00", "isOpen": false }
+    },
+    "services": ["routine", "repair", "inspection", "recall"],
+    "expertise": ["bmw", "mercedes", "audi", "porsche", "luxury_imports"],
+    "currentLoad": 0.75,
+    "rating": 4.8,
+    "certifications": ["ASE_master", "bmw_certified", "mercedes_certified", "luxury_specialist"]
+  },
+  {
+    "id": "SC_005",
+    "name": "Gulf Coast Service",
+    "location": {
+      "latitude": 29.7604,
+      "longitude": -95.3698,
+      "address": "9012 Main St, Houston, TX 77002"
+    },
+    "capacity": {
+      "totalBays": 14,
+      "availableBays": 9,
+      "specializedBays": {
+        "diagnostic": 3,
+        "quick_service": 5,
+        "heavy_repair": 3,
+        "specialty": 1
+      },
+      "maxDailyAppointments": 56,
+      "currentBookings": 38
+    },
+    "operatingHours": {
+      "monday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "tuesday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "wednesday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "thursday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "friday": { "open": "07:00", "close": "19:00", "isOpen": true },
+      "saturday": { "open": "07:00", "close": "17:00", "isOpen": true },
+      "sunday": { "open": "09:00", "close": "15:00", "isOpen": true }
+    },
+    "services": ["routine", "repair", "inspection", "emergency"],
+    "expertise": ["all_makes", "fleet_service", "commercial_vehicles", "diagnostics"],
+    "currentLoad": 0.68,
+    "rating": 4.2,
+    "certifications": ["ASE_certified", "fleet_specialist", "state_licensed"]
+  },
+  {
+    "id": "SC_006",
+    "name": "Rocky Mountain Auto",
+    "location": {
+      "latitude": 39.7392,
+      "longitude": -104.9903,
+      "address": "3456 Colfax Ave, Denver, CO 80205"
+    },
+    "capacity": {
+      "totalBays": 12,
+      "availableBays": 7,
+      "specializedBays": {
+        "diagnostic": 3,
+        "quick_service": 4,
+        "heavy_repair": 2,
+        "specialty": 2
+      },
+      "maxDailyAppointments": 48,
+      "currentBookings": 35
+    },
+    "operatingHours": {
+      "monday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "tuesday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "wednesday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "thursday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "friday": { "open": "08:00", "close": "18:00", "isOpen": true },
+      "saturday": { "open": "08:00", "close": "16:00", "isOpen": true },
+      "sunday": { "open": "00:00", "close": "00:00", "isOpen": false }
+    },
+    "services": ["routine", "repair", "inspection", "emergency"],
+    "expertise": ["subaru", "awd_systems", "mountain_conditions", "diagnostics"],
+    "currentLoad": 0.73,
+    "rating": 4.5,
+    "certifications": ["ASE_certified", "subaru_authorized", "awd_specialist"]
+  }
+]

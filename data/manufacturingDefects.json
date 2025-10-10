@@ -1,0 +1,229 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[
+  {
+    "id": "RCA_001",
+    "defectPattern": "Engine Oil Consumption - Excessive",
+    "rootCause": "Defective piston ring design causing excessive oil burn-off",
+    "manufacturingImpact": {
+      "component": "Engine Block Assembly",
+      "supplier": "Powertrain Manufacturing Inc.",
+      "productionLine": "Engine Line 2",
+      "batchNumbers": ["ENG2024-1501", "ENG2024-1502", "ENG2024-1503"],
+      "estimatedAffectedUnits": 15750,
+      "qualityMetric": {
+        "defectRate": 0.085,
+        "customerComplaints": 1250,
+        "warrantyReturns": 890,
+        "fieldFailures": 425
+      }
+    },
+    "correctiveAction": {
+      "id": "CAPA_001",
+      "description": "Redesign piston ring specifications and update manufacturing process",
+      "type": "design_change",
+      "priority": 9,
+      "assignedTo": "Engine Design Team",
+      "dueDate": "2025-02-15T00:00:00Z",
+      "status": "implementing",
+      "effectiveness": 0.92,
+      "implementationCost": 2500000
+    },
+    "affectedVehicles": ["VEH_001", "VEH_004", "VEH_007"],
+    "severity": 8,
+    "frequency": 12.5,
+    "costImpact": 4750000,
+    "timeline": "2024-01-15T00:00:00Z",
+    "status": "implementing"
+  },
+  {
+    "id": "RCA_002",
+    "defectPattern": "Brake Pad Premature Wear",
+    "rootCause": "Incorrect brake pad compound formula leading to accelerated wear",
+    "manufacturingImpact": {
+      "component": "Brake Pad Assembly",
+      "supplier": "Friction Materials Corp.",
+      "productionLine": "Brake Components Line 1",
+      "batchNumbers": ["BRK2024-0801", "BRK2024-0802", "BRK2024-0803", "BRK2024-0804"],
+      "estimatedAffectedUnits": 28900,
+      "qualityMetric": {
+        "defectRate": 0.145,
+        "customerComplaints": 2100,
+        "warrantyReturns": 1650,
+        "fieldFailures": 850
+      }
+    },
+    "correctiveAction": {
+      "id": "CAPA_002",
+      "description": "Reformulate brake pad compound and implement enhanced quality testing",
+      "type": "corrective",
+      "priority": 8,
+      "assignedTo": "Materials Engineering",
+      "dueDate": "2024-12-01T00:00:00Z",
+      "status": "action_planned",
+      "effectiveness": 0.88,
+      "implementationCost": 1200000
+    },
+    "affectedVehicles": ["VEH_002", "VEH_003", "VEH_006"],
+    "severity": 7,
+    "frequency": 18.3,
+    "costImpact": 3200000,
+    "timeline": "2024-03-20T00:00:00Z",
+    "status": "action_planned"
+  },
+  {
+    "id": "RCA_003",
+    "defectPattern": "Transmission Shift Solenoid Failure",
+    "rootCause": "Inadequate seal material causing fluid contamination and solenoid malfunction",
+    "manufacturingImpact": {
+      "component": "Transmission Solenoid Package",
+      "supplier": "Transmission Systems Ltd.",
+      "productionLine": "Transmission Assembly Line 3",
+      "batchNumbers": ["TRN2024-0401", "TRN2024-0402"],
+      "estimatedAffectedUnits": 8750,
+      "qualityMetric": {
+        "defectRate": 0.067,
+        "customerComplaints": 575,
+        "warrantyReturns": 425,
+        "fieldFailures": 285
+      }
+    },
+    "correctiveAction": {
+      "id": "CAPA_003",
+      "description": "Upgrade seal material specification and implement leak testing protocol",
+      "type": "preventive",
+      "priority": 7,
+      "assignedTo": "Transmission Engineering",
+      "dueDate": "2025-01-30T00:00:00Z",
+      "status": "investigating",
+      "effectiveness": 0.94,
+      "implementationCost": 850000
+    },
+    "affectedVehicles": ["VEH_006"],
+    "severity": 6,
+    "frequency": 8.2,
+    "costImpact": 1950000,
+    "timeline": "2024-05-10T00:00:00Z",
+    "status": "investigating"
+  },
+  {
+    "id": "RCA_004",
+    "defectPattern": "Battery Voltage Regulation Issues",
+    "rootCause": "Alternator voltage regulator circuit design flaw causing inconsistent charging",
+    "manufacturingImpact": {
+      "component": "Alternator Assembly",
+      "supplier": "Electrical Systems Manufacturing",
+      "productionLine": "Electrical Components Line 2",
+      "batchNumbers": ["ALT2024-0601", "ALT2024-0602", "ALT2024-0603"],
+      "estimatedAffectedUnits": 12350,
+      "qualityMetric": {
+        "defectRate": 0.095,
+        "customerComplaints": 890,
+        "warrantyReturns": 675,
+        "fieldFailures": 395
+      }
+    },
+    "correctiveAction": {
+      "id": "CAPA_004",
+      "description": "Redesign voltage regulator circuit and update testing procedures",
+      "type": "design_change",
+      "priority": 8,
+      "assignedTo": "Electrical Engineering Team",
+      "dueDate": "2025-03-15T00:00:00Z",
+      "status": "identified",
+      "effectiveness": 0.91,
+      "implementationCost": 1650000
+    },
+    "affectedVehicles": ["VEH_003", "VEH_006"],
+    "severity": 7,
+    "frequency": 10.8,
+    "costImpact": 2450000,
+    "timeline": "2024-06-25T00:00:00Z",
+    "status": "identified"
+  },
+  {
+    "id": "RCA_005",
+    "defectPattern": "Catalytic Converter Efficiency Degradation",
+    "rootCause": "Catalyst substrate material degradation due to thermal cycling stress",
+    "manufacturingImpact": {
+      "component": "Catalytic Converter Assembly",
+      "supplier": "Emissions Control Technologies",
+      "productionLine": "Emissions Line 1",
+      "batchNumbers": ["CAT2024-0301", "CAT2024-0302", "CAT2024-0303", "CAT2024-0304", "CAT2024-0305"],
+      "estimatedAffectedUnits": 22100,
+      "qualityMetric": {
+        "defectRate": 0.078,
+        "customerComplaints": 1450,
+        "warrantyReturns": 1120,
+        "fieldFailures": 675
+      }
+    },
+    "correctiveAction": {
+      "id": "CAPA_005",
+      "description": "Improve catalyst substrate material and thermal management design",
+      "type": "design_change",
+      "priority": 6,
+      "assignedTo": "Emissions Engineering",
+      "dueDate": "2025-04-30T00:00:00Z",
+      "status": "action_planned",
+      "effectiveness": 0.87,
+      "implementationCost": 1950000
+    },
+    "affectedVehicles": ["VEH_004"],
+    "severity": 5,
+    "frequency": 14.7,
+    "costImpact": 2850000,
+    "timeline": "2024-04-12T00:00:00Z",
+    "status": "action_planned"
+  },
+  {
+    "id": "RCA_006",
+    "defectPattern": "Airbag System Warning Light False Activation",
+    "rootCause": "Clock spring connector wire fatigue due to insufficient strain relief design",
+    "manufacturingImpact": {
+      "component": "Steering Wheel Clock Spring Assembly",
+      "supplier": "Safety Systems International",
+      "productionLine": "Safety Components Line 1",
+      "batchNumbers": ["SRS2024-0701", "SRS2024-0702"],
+      "estimatedAffectedUnits": 6780,
+      "qualityMetric": {
+        "defectRate": 0.054,
+        "customerComplaints": 385,
+        "warrantyReturns": 290,
+        "fieldFailures": 185
+      }
+    },
+    "correctiveAction": {
+      "id": "CAPA_006",
+      "description": "Redesign clock spring connector with improved strain relief and durability testing",
+      "type": "design_change",
+      "priority": 9,
+      "assignedTo": "Safety Systems Engineering",
+      "dueDate": "2024-11-30T00:00:00Z",
+      "status": "implementing",
+      "effectiveness": 0.96,
+      "implementationCost": 750000
+    },
+    "affectedVehicles": ["VEH_006"],
+    "severity": 9,
+    "frequency": 5.4,
+    "costImpact": 1650000,
+    "timeline": "2024-07-08T00:00:00Z",
+    "status": "implementing"
+  }
+]

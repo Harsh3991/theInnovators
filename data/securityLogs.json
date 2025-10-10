@@ -1,0 +1,229 @@
+[
+  {
+    "id": "UEB_001",
+    "timestamp": "2024-10-09T14:23:45Z",
+    "anomalyType": "unusual_behavior",
+    "severity": "medium",
+    "entityId": "user_tech_001",
+    "entityType": "user",
+    "description": "Technician accessing customer data outside normal working hours",
+    "riskScore": 0.65,
+    "actionTaken": "alert",
+    "investigationStatus": "investigating",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "Increased monitoring of user activity",
+      "Notification sent to supervisor",
+      "Access pattern analysis initiated"
+    ]
+  },
+  {
+    "id": "UEB_002",
+    "timestamp": "2024-10-08T22:15:32Z",
+    "anomalyType": "data_access",
+    "severity": "high",
+    "entityId": "user_advisor_003",
+    "entityType": "user",
+    "description": "Service advisor accessing unusually large volume of customer records in short time period",
+    "riskScore": 0.82,
+    "actionTaken": "block",
+    "investigationStatus": "completed",
+    "falsePositive": true,
+    "mitigationSteps": [
+      "Temporary access suspension",
+      "Manager consultation",
+      "Legitimate business need confirmed",
+      "Access restored with documentation"
+    ]
+  },
+  {
+    "id": "UEB_003",
+    "timestamp": "2024-10-07T16:45:18Z",
+    "anomalyType": "system_compromise",
+    "severity": "critical",
+    "entityId": "diagnostic_terminal_05",
+    "entityType": "device",
+    "description": "Diagnostic terminal showing signs of potential malware infection",
+    "riskScore": 0.94,
+    "actionTaken": "quarantine",
+    "investigationStatus": "investigating",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "Device isolated from network",
+      "Security team notified",
+      "Malware scan initiated",
+      "Forensic analysis in progress"
+    ]
+  },
+  {
+    "id": "UEB_004",
+    "timestamp": "2024-10-06T09:32:07Z",
+    "anomalyType": "unauthorized_access",
+    "severity": "high",
+    "entityId": "maintenance_app_02",
+    "entityType": "application",
+    "description": "Application accessed from unrecognized IP address with failed authentication attempts",
+    "riskScore": 0.78,
+    "actionTaken": "block",
+    "investigationStatus": "completed",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "IP address blocked",
+      "Account locked after failed attempts",
+      "User notified of suspicious activity",
+      "Two-factor authentication enabled"
+    ]
+  },
+  {
+    "id": "UEB_005",
+    "timestamp": "2024-10-05T11:18:55Z",
+    "anomalyType": "privilege_escalation",
+    "severity": "critical",
+    "entityId": "user_temp_worker_007",
+    "entityType": "user",
+    "description": "Temporary worker attempting to access administrative functions beyond assigned role",
+    "riskScore": 0.91,
+    "actionTaken": "quarantine",
+    "investigationStatus": "investigating",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "Account suspended immediately",
+      "Access logs reviewed",
+      "HR department notified",
+      "Security interview scheduled"
+    ]
+  },
+  {
+    "id": "UEB_006",
+    "timestamp": "2024-10-04T13:27:41Z",
+    "anomalyType": "data_exfiltration",
+    "severity": "high",
+    "entityId": "user_manager_002",
+    "entityType": "user",
+    "description": "Manager downloading large volumes of service records to external storage device",
+    "riskScore": 0.75,
+    "actionTaken": "alert",
+    "investigationStatus": "completed",
+    "falsePositive": true,
+    "mitigationSteps": [
+      "Manager interviewed regarding data access",
+      "Legitimate backup operation confirmed",
+      "Data handling procedure review completed",
+      "Enhanced logging implemented"
+    ]
+  },
+  {
+    "id": "UEB_007",
+    "timestamp": "2024-10-03T08:45:23Z",
+    "anomalyType": "unusual_behavior",
+    "severity": "low",
+    "entityId": "diagnostic_system_main",
+    "entityType": "system",
+    "description": "Main diagnostic system showing unusual CPU usage patterns during off-peak hours",
+    "riskScore": 0.35,
+    "actionTaken": "monitor",
+    "investigationStatus": "completed",
+    "falsePositive": true,
+    "mitigationSteps": [
+      "System performance monitoring increased",
+      "Background maintenance task identified",
+      "Scheduled maintenance window adjusted",
+      "Normal operations confirmed"
+    ]
+  },
+  {
+    "id": "UEB_008",
+    "timestamp": "2024-10-02T19:12:36Z",
+    "anomalyType": "unauthorized_access",
+    "severity": "medium",
+    "entityId": "mobile_device_tech_012",
+    "entityType": "device",
+    "description": "Technician mobile device accessing system from unusual geographic location",
+    "riskScore": 0.58,
+    "actionTaken": "alert",
+    "investigationStatus": "completed",
+    "falsePositive": true,
+    "mitigationSteps": [
+      "Location verification with employee",
+      "Business travel confirmed",
+      "Secure VPN connection verified",
+      "Travel policy compliance checked"
+    ]
+  },
+  {
+    "id": "UEB_009",
+    "timestamp": "2024-10-01T15:33:12Z",
+    "anomalyType": "data_access",
+    "severity": "medium",
+    "entityId": "user_customer_service_005",
+    "entityType": "user",
+    "description": "Customer service representative accessing vehicle data for vehicles not currently in service queue",
+    "riskScore": 0.62,
+    "actionTaken": "monitor",
+    "investigationStatus": "investigating",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "Access pattern analysis ongoing",
+      "Supervisor notification sent",
+      "Additional monitoring implemented",
+      "User training scheduled"
+    ]
+  },
+  {
+    "id": "UEB_010",
+    "timestamp": "2024-09-30T12:08:47Z",
+    "anomalyType": "system_compromise",
+    "severity": "low",
+    "entityId": "scheduling_app_01",
+    "entityType": "application",
+    "description": "Scheduling application showing minor performance anomalies and unusual network traffic",
+    "riskScore": 0.28,
+    "actionTaken": "monitor",
+    "investigationStatus": "completed",
+    "falsePositive": true,
+    "mitigationSteps": [
+      "Application performance monitoring",
+      "Network traffic analysis completed",
+      "Software update deployment verified",
+      "Normal operation restored"
+    ]
+  },
+  {
+    "id": "UEB_011",
+    "timestamp": "2024-09-29T10:55:29Z",
+    "anomalyType": "privilege_escalation",
+    "severity": "high",
+    "entityId": "user_contractor_009",
+    "entityType": "user",
+    "description": "External contractor attempting to access financial data beyond scope of work",
+    "riskScore": 0.84,
+    "actionTaken": "block",
+    "investigationStatus": "completed",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "Contractor access immediately revoked",
+      "Contract manager notified",
+      "Access scope review completed",
+      "Enhanced contractor monitoring implemented"
+    ]
+  },
+  {
+    "id": "UEB_012",
+    "timestamp": "2024-09-28T14:42:16Z",
+    "anomalyType": "data_exfiltration",
+    "severity": "critical",
+    "entityId": "user_former_employee_001",
+    "entityType": "user",
+    "description": "Former employee account still active and attempting to access sensitive customer data",
+    "riskScore": 0.97,
+    "actionTaken": "block",
+    "investigationStatus": "completed",
+    "falsePositive": false,
+    "mitigationSteps": [
+      "Account deactivated immediately",
+      "HR termination process review",
+      "Access audit of all former employees",
+      "Automated deactivation process implemented"
+    ]
+  }
+]
