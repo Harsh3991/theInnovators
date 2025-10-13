@@ -1,5 +1,21 @@
 import React, { useState } from 'react';
-import { StyleSheet, View, Text, TouchableOpacity, ScrollView } from 'react-native';
+import { ScrollView } from 'react-native';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
+import { ThemeProvider } from 'styled-components/native';
+
+// Import styled components and animations
+import { theme } from '../../styles/theme';
+import {
+  SafeContainer,
+  Title,
+  BodyText,
+  Row,
+  Column,
+  Spacer,
+} from '../../styles/components';
+import { AnimatedScreen, AnimatedButton } from '../../styles/animationsSimple';
+
+// Import existing components
 import { ServiceScheduler } from '../../components/ServiceScheduler';
 import { RCAAnalytics } from '../../components/RCAAnalytics';
 
@@ -7,109 +23,110 @@ export default function AnalyticsScreen() {
   const [activeView, setActiveView] = useState<'scheduling' | 'rca'>('scheduling');
 
   return (
-    <View style={styles.container}>
-      <View style={styles.header}>
-        <Text style={styles.title}>Analytics & Operations</Text>
-        <Text style={styles.subtitle}>
-          Service Scheduling & Root Cause Analysis Management
-        </Text>
-      </View>
+    <ThemeProvider theme={theme}>
+      <SafeContainer>
+        <AnimatedScreen>
+          <ScrollView 
+            showsVerticalScrollIndicator={false}
+            contentContainerStyle={{ padding: theme.spacing.md }}
+          >
+            {/* Header */}
+            <Row justify="space-between" style={{ marginBottom: theme.spacing.xl }}>
+              <Column style={{ flex: 1 }}>
+                <Title level={1}>Analytics & Operations</Title>
+                <BodyText secondary>
+                  Service Scheduling & Root Cause Analysis Management
+                </BodyText>
+              </Column>
+              <MaterialCommunityIcons 
+                name="chart-line" 
+                size={32} 
+                color={theme.colors.primary} 
+              />
+            </Row>
 
-      <View style={styles.toggleContainer}>
-        <TouchableOpacity
-          style={[
-            styles.toggleButton,
-            activeView === 'scheduling' && styles.activeToggle
-          ]}
-          onPress={() => setActiveView('scheduling')}
-        >
-          <Text style={[
-            styles.toggleText,
-            activeView === 'scheduling' && styles.activeToggleText
-          ]}>
-            📅 Service Scheduling
-          </Text>
-        </TouchableOpacity>
-        <TouchableOpacity
-          style={[
-            styles.toggleButton,
-            activeView === 'rca' && styles.activeToggle
-          ]}
-          onPress={() => setActiveView('rca')}
-        >
-          <Text style={[
-            styles.toggleText,
-            activeView === 'rca' && styles.activeToggleText
-          ]}>
-            🔍 RCA & CAPA
-          </Text>
-        </TouchableOpacity>
-      </View>
+            {/* Toggle Buttons */}
+            <Row justify="space-between" style={{ marginBottom: theme.spacing.xl }}>
+              <AnimatedButton
+                onPress={() => setActiveView('scheduling')}
+                variant={activeView === 'scheduling' ? 'primary' : 'outline'}
+                style={{ flex: 1, marginRight: theme.spacing.sm }}
+              >
+                <MaterialCommunityIcons 
+                  name="calendar-clock" 
+                  size={20} 
+                  color={activeView === 'scheduling' ? 'white' : theme.colors.primary} 
+                />
+                <BodyText style={{ 
+                  color: activeView === 'scheduling' ? 'white' : theme.colors.primary, 
+                  marginLeft: theme.spacing.xs 
+                }}>
+                  Scheduling
+                </BodyText>
+              </AnimatedButton>
+              
+              <AnimatedButton
+                onPress={() => setActiveView('rca')}
+                variant={activeView === 'rca' ? 'primary' : 'outline'}
+                style={{ flex: 1, marginLeft: theme.spacing.sm }}
+              >
+                <MaterialCommunityIcons 
+                  name="chart-tree" 
+                  size={20} 
+                  color={activeView === 'rca' ? 'white' : theme.colors.primary} 
+                />
+                <BodyText style={{ 
+                  color: activeView === 'rca' ? 'white' : theme.colors.primary, 
+                  marginLeft: theme.spacing.xs 
+                }}>
+                  RCA Analytics
+                </BodyText>
+              </AnimatedButton>
+            </Row>
 
-      {activeView === 'scheduling' && (
-        <View style={styles.viewContainer}>
-          <ServiceScheduler />
-        </View>
-      )}
+            {/* Content */}
+            {activeView === 'scheduling' && (
+              <>
+                <Row style={{ marginBottom: theme.spacing.md }}>
+                  <MaterialCommunityIcons 
+                    name="calendar-clock" 
+                    size={24} 
+                    color={theme.colors.success} 
+                  />
+                  <Column style={{ marginLeft: theme.spacing.sm, flex: 1 }}>
+                    <Title level={3}>Service Scheduling</Title>
+                    <BodyText secondary>
+                      AI-powered appointment scheduling and resource optimization
+                    </BodyText>
+                  </Column>
+                </Row>
+                <ServiceScheduler />
+              </>
+            )}
 
-      {activeView === 'rca' && (
-        <View style={styles.viewContainer}>
-          <RCAAnalytics />
-        </View>
-      )}
-    </View>
+            {activeView === 'rca' && (
+              <>
+                <Row style={{ marginBottom: theme.spacing.md }}>
+                  <MaterialCommunityIcons 
+                    name="chart-tree" 
+                    size={24} 
+                    color={theme.colors.error} 
+                  />
+                  <Column style={{ marginLeft: theme.spacing.sm, flex: 1 }}>
+                    <Title level={3}>Root Cause Analysis</Title>
+                    <BodyText secondary>
+                      Deep dive into failure patterns and maintenance insights
+                    </BodyText>
+                  </Column>
+                </Row>
+                <RCAAnalytics />
+              </>
+            )}
+
+            <Spacer size="xxl" />
+          </ScrollView>
+        </AnimatedScreen>
+      </SafeContainer>
+    </ThemeProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#f5f5f5',
-  },
-  header: {
-    backgroundColor: '#1976D2',
-    padding: 20,
-    paddingTop: 40,
-  },
-  title: {
-    fontSize: 28,
-    fontWeight: 'bold',
-    color: 'white',
-    marginBottom: 8,
-  },
-  subtitle: {
-    fontSize: 16,
-    color: 'rgba(255, 255, 255, 0.8)',
-    lineHeight: 22,
-  },
-  toggleContainer: {
-    flexDirection: 'row',
-    backgroundColor: 'white',
-    borderBottomWidth: 1,
-    borderBottomColor: '#e0e0e0',
-  },
-  toggleButton: {
-    flex: 1,
-    paddingVertical: 16,
-    paddingHorizontal: 12,
-    alignItems: 'center',
-    borderBottomWidth: 3,
-    borderBottomColor: 'transparent',
-  },
-  activeToggle: {
-    borderBottomColor: '#1976D2',
-    backgroundColor: '#f0f8ff',
-  },
-  toggleText: {
-    fontSize: 16,
-    color: '#666',
-    fontWeight: '500',
-  },
-  activeToggleText: {
-    color: '#1976D2',
-    fontWeight: 'bold',
-  },
-  viewContainer: {
-    flex: 1,
-  },
-});

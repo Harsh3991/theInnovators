@@ -1,26 +1,26 @@
 // Service Scheduler - Advanced appointment scheduling with calendar integration and optimization
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useMemo, useState } from 'react';
 import {
-  View,
-  Text,
-  StyleSheet,
-  ScrollView,
-  TouchableOpacity,
   Alert,
   Dimensions,
   Modal,
+  ScrollView,
+  StyleSheet,
+  Text,
   TextInput,
+  TouchableOpacity,
+  View,
 } from 'react-native';
+import { useEngagementAgent } from '../hooks/useEngagementAgent';
 import { useSchedulingAgent } from '../hooks/useSchedulingAgent';
 import { useVehicleData } from '../hooks/useVehicleData';
-import { useEngagementAgent } from '../hooks/useEngagementAgent';
-import { 
-  ServiceAppointment, 
-  Vehicle, 
-  ServiceCenter, 
-  UrgencyLevel, 
+import {
+  MaintenancePrediction,
+  ServiceAppointment,
+  ServiceCenter,
   ServiceType,
-  MaintenancePrediction 
+  UrgencyLevel,
+  Vehicle
 } from '../types';
 
 const { width } = Dimensions.get('window');
@@ -236,11 +236,19 @@ export const ServiceScheduler: React.FC = () => {
     const month = selectedDate.getMonth();
     const firstDay = new Date(year, month, 1);
     const lastDay = new Date(year, month + 1, 0);
+    const startDay = firstDay.getDay(); // 0 = Sunday, 1 = Monday, etc.
     const days = [];
 
+    // Add empty cells for days before the first day of the month
+    for (let i = 0; i < startDay; i++) {
+      days.push(null);
+    }
+
+    // Add actual days of the month
     for (let date = new Date(firstDay); date <= lastDay; date.setDate(date.getDate() + 1)) {
       days.push(new Date(date));
     }
+    
     return days;
   }, [selectedDate]);
 
@@ -388,18 +396,35 @@ export const ServiceScheduler: React.FC = () => {
           </TouchableOpacity>
         </View>
 
-        <View style={styles.calendar}>
-          {calendarDays.map((day) => (
-            <CalendarDay
-              key={day.toISOString()}
-              date={day}
-              appointments={activeAppointments.filter(apt => 
-                new Date(apt.scheduledDate).toDateString() === day.toDateString()
-              )}
-              isSelected={day.toDateString() === selectedDate.toDateString()}
-              isToday={day.toDateString() === new Date().toDateString()}
-              onPress={() => setSelectedDate(new Date(day))}
-            />
+        {/* Weekday Headers */}
+        <View style={styles.weekdayHeaders}>
+          {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map((day) => (
+            <Text key={day} style={styles.weekdayHeader}>{day}</Text>
+          ))}
+        </View>
+
+        <View style={styles.calendarContainer}>
+          {Array.from({ length: Math.ceil(calendarDays.length / 7) }).map((_, weekIndex) => (
+            <View key={weekIndex} style={styles.calendarWeek}>
+              {calendarDays.slice(weekIndex * 7, (weekIndex + 1) * 7).map((day, dayIndex) => {
+                const index = weekIndex * 7 + dayIndex;
+                if (day === null) {
+                  return <View key={`empty-${index}`} style={styles.emptyCalendarDay} />;
+                }
+                return (
+                  <CalendarDay
+                    key={day.toISOString()}
+                    date={day}
+                    appointments={activeAppointments.filter(apt => 
+                      new Date(apt.scheduledDate).toDateString() === day.toDateString()
+                    )}
+                    isSelected={day.toDateString() === selectedDate.toDateString()}
+                    isToday={day.toDateString() === new Date().toDateString()}
+                    onPress={() => setSelectedDate(new Date(day))}
+                  />
+                );
+              })}
+            </View>
           ))}
         </View>
       </View>
@@ -581,35 +606,60 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     color: '#333',
   },
-  calendar: {
+  weekdayHeaders: {
     flexDirection: 'row',
-    flexWrap: 'wrap',
     justifyContent: 'space-between',
+    marginBottom: 8,
+  },
+  weekdayHeader: {
+    width: 40,
+    textAlign: 'center',
+    fontSize: 12,
+    fontWeight: '600',
+    color: '#666',
+  },
+  calendarContainer: {
+    width: '100%',
+  },
+  calendarWeek: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    marginBottom: 4,
   },
   calendarDay: {
-    width: (width - 64) / 7,
+    width: 40,
     height: 40,
     justifyContent: 'center',
     alignItems: 'center',
-    marginBottom: 8,
-    borderRadius: 4,
+    borderRadius: 6,
+    backgroundColor: '#f8f8f8',
+    borderWidth: 1,
+    borderColor: '#e0e0e0',
+  },
+  emptyCalendarDay: {
+    width: 40,
+    height: 40,
   },
   selectedDay: {
     backgroundColor: '#1976D2',
+    borderColor: '#1976D2',
   },
   todayDay: {
     borderWidth: 2,
     borderColor: '#4CAF50',
+    backgroundColor: '#f1f8e9',
   },
   dayNumber: {
-    fontSize: 14,
+    fontSize: 16,
     color: '#333',
+    fontWeight: '500',
   },
   selectedText: {
     color: 'white',
+    fontWeight: 'bold',
   },
   todayText: {
-    color: '#4CAF50',
+    color: '#2e7d32',
     fontWeight: 'bold',
   },
   appointmentIndicator: {

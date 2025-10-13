@@ -1,74 +1,123 @@
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 import React from 'react';
-import { StyleSheet, View, Text, ScrollView } from 'react-native';
+import { ScrollView } from 'react-native';
+import { ThemeProvider } from 'styled-components/native';
+
+// Import styled components and animations
+import { AnimatedButton, AnimatedScreen } from '../../styles/animationsSimple';
+import {
+    BodyText,
+    Column,
+    Row,
+    SafeContainer,
+    Spacer,
+    Title,
+} from '../../styles/components';
+import { theme } from '../../styles/theme';
+
+// Import existing components
+import { Authorized } from '../../components/Authorized';
 import { CustomerEngagement } from '../../components/CustomerEngagement';
+import { UserRoleDisplay } from '../../components/UserRoleDisplay';
 import { VehicleHealthMonitor } from '../../components/VehicleHealthMonitor';
+import { ROLE_SETS } from '../../utils/roleUtils';
 
 export default function FleetManagementScreen() {
   return (
-    <ScrollView style={styles.container}>
-      <View style={styles.header}>
-        <Text style={styles.title}>Fleet Management Hub</Text>
-        <Text style={styles.subtitle}>
-          Customer Relations & Vehicle Fleet Overview
-        </Text>
-      </View>
+    <ThemeProvider theme={theme}>
+      <SafeContainer>
+        <AnimatedScreen>
+          <ScrollView 
+            showsVerticalScrollIndicator={false}
+            contentContainerStyle={{ padding: theme.spacing.md }}
+          >
+            {/* Header */}
+            <Row justify="space-between" style={{ marginBottom: theme.spacing.xl }}>
+              <Column style={{ flex: 1 }}>
+                <Title level={1}>Fleet Management</Title>
+                <BodyText secondary>
+                  Customer Relations & Vehicle Fleet Overview
+                </BodyText>
+              </Column>
+              <MaterialCommunityIcons 
+                name="car-multiple" 
+                size={32} 
+                color={theme.colors.primary} 
+              />
+            </Row>
 
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Customer Engagement Center</Text>
-        <Text style={styles.sectionDescription}>
-          AI-powered customer communication, service scheduling, and relationship management
-        </Text>
-        <CustomerEngagement />
-      </View>
+            {/* User Role Display for Testing */}
+            <UserRoleDisplay />
 
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Fleet Health Overview</Text>
-        <Text style={styles.sectionDescription}>
-          Real-time monitoring and health assessment across your entire vehicle fleet
-        </Text>
-        <VehicleHealthMonitor />
-      </View>
-    </ScrollView>
+            {/* Quick Actions */}
+            <Row justify="space-between" style={{ marginBottom: theme.spacing.xl }}>
+              <AnimatedButton
+                onPress={() => console.log('View All Vehicles')}
+                variant="primary"
+                style={{ flex: 1, marginRight: theme.spacing.sm }}
+              >
+                <MaterialCommunityIcons name="car-multiple" size={20} color="white" />
+                <BodyText style={{ color: 'white', marginLeft: theme.spacing.xs }}>
+                  All Vehicles
+                </BodyText>
+              </AnimatedButton>
+              
+              <AnimatedButton
+                onPress={() => console.log('Add Vehicle')}
+                variant="secondary"
+                style={{ flex: 1, marginLeft: theme.spacing.sm }}
+              >
+                <MaterialCommunityIcons name="plus" size={20} color={theme.colors.primary} />
+                <BodyText style={{ color: theme.colors.primary, marginLeft: theme.spacing.xs }}>
+                  Add Vehicle
+                </BodyText>
+              </AnimatedButton>
+            </Row>
+
+            {/* Customer Engagement Section - Only for Admin and Manager */}
+            <Authorized allowedRoles={ROLE_SETS.CUSTOMER_ENGAGEMENT}>
+              <Row style={{ marginBottom: theme.spacing.md }}>
+                <MaterialCommunityIcons 
+                  name="account-group" 
+                  size={24} 
+                  color={theme.colors.secondary} 
+                />
+                <Column style={{ marginLeft: theme.spacing.sm, flex: 1 }}>
+                  <Title level={3}>Customer Engagement Center</Title>
+                  <BodyText secondary>
+                    AI-powered customer communication, service scheduling, and relationship management
+                  </BodyText>
+                </Column>
+              </Row>
+              
+              <CustomerEngagement />
+            </Authorized>
+            
+            <Spacer size="lg" />
+
+            {/* Fleet Health Section */}
+            <Row style={{ marginBottom: theme.spacing.md }}>
+              <MaterialCommunityIcons 
+                name="heart-pulse" 
+                size={24} 
+                color={theme.colors.success} 
+              />
+              <Column style={{ marginLeft: theme.spacing.sm, flex: 1 }}>
+                <Title level={3}>Fleet Health Overview</Title>
+                <BodyText secondary>
+                  Real-time monitoring and health assessment across your entire vehicle fleet
+                </BodyText>
+              </Column>
+            </Row>
+            
+            <VehicleHealthMonitor />
+
+            <Spacer size="xxl" />
+          </ScrollView>
+        </AnimatedScreen>
+      </SafeContainer>
+    </ThemeProvider>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#f5f5f5',
-  },
-  header: {
-    backgroundColor: '#1976D2',
-    padding: 20,
-    paddingTop: 40,
-  },
-  title: {
-    fontSize: 28,
-    fontWeight: 'bold',
-    color: 'white',
-    marginBottom: 8,
-  },
-  subtitle: {
-    fontSize: 16,
-    color: 'rgba(255, 255, 255, 0.8)',
-    lineHeight: 22,
-  },
-  section: {
-    marginBottom: 24,
-  },
-  sectionTitle: {
-    fontSize: 20,
-    fontWeight: 'bold',
-    color: '#333',
-    paddingHorizontal: 16,
-    paddingTop: 20,
-    marginBottom: 8,
-  },
-  sectionDescription: {
-    fontSize: 14,
-    color: '#666',
-    paddingHorizontal: 16,
-    marginBottom: 16,
-    lineHeight: 20,
-  },
-});
+
