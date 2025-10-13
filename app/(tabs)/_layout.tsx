@@ -1,6 +1,7 @@
 import { Tabs } from 'expo-router';
 import React from 'react';
 import { Platform } from 'react-native';
+import { MaterialCommunityIcons } from '@expo/vector-icons';
 
 export default function TabLayout() {
   return (
@@ -27,6 +28,13 @@ export default function TabLayout() {
         options={{
           title: 'Master Agent',
           tabBarLabel: 'Dashboard',
+          tabBarIcon: ({ color, focused }) => (
+            <MaterialCommunityIcons 
+              name={focused ? 'view-dashboard' : 'view-dashboard-outline'} 
+              size={24} 
+              color={color} 
+            />
+          ),
         }}
       />
       <Tabs.Screen
@@ -34,6 +42,13 @@ export default function TabLayout() {
         options={{
           title: 'Vehicle Health',
           tabBarLabel: 'Fleet',
+          tabBarIcon: ({ color, focused }) => (
+            <MaterialCommunityIcons 
+              name={focused ? 'car-multiple' : 'car-outline'} 
+              size={24} 
+              color={color} 
+            />
+          ),
         }}
       />
       <Tabs.Screen
@@ -41,6 +56,13 @@ export default function TabLayout() {
         options={{
           title: 'Predictive AI',
           tabBarLabel: 'Maintenance',
+          tabBarIcon: ({ color, focused }) => (
+            <MaterialCommunityIcons 
+              name={focused ? 'tools' : 'hammer-wrench'} 
+              size={24} 
+              color={color} 
+            />
+          ),
         }}
       />
       <Tabs.Screen
@@ -48,6 +70,13 @@ export default function TabLayout() {
         options={{
           title: 'Analytics',
           tabBarLabel: 'Reports',
+          tabBarIcon: ({ color, focused }) => (
+            <MaterialCommunityIcons 
+              name={focused ? 'chart-line' : 'chart-line-stacked'} 
+              size={24} 
+              color={color} 
+            />
+          ),
         }}
       />
       <Tabs.Screen
@@ -55,6 +84,13 @@ export default function TabLayout() {
         options={{
           title: 'Security',
           tabBarLabel: 'UEBA',
+          tabBarIcon: ({ color, focused }) => (
+            <MaterialCommunityIcons 
+              name={focused ? 'shield-check' : 'shield-outline'} 
+              size={24} 
+              color={color} 
+            />
+          ),
         }}
       />
     </Tabs>

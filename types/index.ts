@@ -492,3 +492,73 @@ export interface DiagnosticTroubleCodes {
   pending: string[];
   permanent: string[];
 }
+
+// Authentication Types
+export interface User {
+  id: string;
+  email: string;
+  firstName: string;
+  lastName: string;
+  role: UserRole;
+  organizationId?: string;
+  profilePicture?: string;
+  createdAt: Date;
+  lastLogin?: Date;
+  isEmailVerified: boolean;
+  preferences: UserPreferences;
+}
+
+export interface UserPreferences {
+  theme: 'light' | 'dark' | 'auto';
+  notifications: NotificationSettings;
+  language: string;
+  timezone: string;
+}
+
+export interface NotificationSettings {
+  email: boolean;
+  push: boolean;
+  maintenanceAlerts: boolean;
+  securityAlerts: boolean;
+  performanceReports: boolean;
+}
+
+export enum UserRole {
+  ADMIN = 'admin',
+  MANAGER = 'manager',
+  USER = 'user',
+  FLEET_MANAGER = 'fleet_manager',
+  TECHNICIAN = 'technician',
+  CUSTOMER = 'customer',
+  ANALYST = 'analyst'
+}
+
+export interface AuthState {
+  user: User | null;
+  isAuthenticated: boolean;
+  isLoading: boolean;
+  token?: string;
+}
+
+export interface LoginCredentials {
+  email: string;
+  password: string;
+}
+
+export interface SignupData {
+  email: string;
+  password: string;
+  confirmPassword: string;
+  firstName: string;
+  lastName: string;
+  role: UserRole;
+  organizationId?: string;
+}
+
+export interface AuthResponse {
+  success: boolean;
+  user?: User;
+  token?: string;
+  message?: string;
+  error?: string;
+}
